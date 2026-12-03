@@ -1,0 +1,60 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$saltFilmes2026x$PBXs4MqwdhIwotU9mAAjh/ZoZJ0iuy+rMIkXjjEAR7w=",
+      "last_login": null,
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "",
+      "last_name": "",
+      "email": "admin@exemplo.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-12-02T12:00:00Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "filmes.filme",
+    "pk": 1,
+    "fields": {
+      "titulo": "Interestelar",
+      "diretor": "Christopher Nolan",
+      "ano": 2014,
+      "assistido": true
+    }
+  },
+  {
+    "model": "filmes.filme",
+    "pk": 2,
+    "fields": {
+      "titulo": "Parasita",
+      "diretor": "Bong Joon-ho",
+      "ano": 2019,
+      "assistido": true
+    }
+  },
+  {
+    "model": "filmes.filme",
+    "pk": 3,
+    "fields": {
+      "titulo": "Cidade de Deus",
+      "diretor": "Fernando Meirelles",
+      "ano": 2002,
+      "assistido": false
+    }
+  },
+  {
+    "model": "filmes.filme",
+    "pk": 4,
+    "fields": {
+      "titulo": "O Auto da Compadecida",
+      "diretor": "Guel Arraes",
+      "ano": 2000,
+      "assistido": false
+    }
+  }
+]
